@@ -94,15 +94,20 @@ Downloads folder until you understand the preview.
 3. `organize_folder()` validates the folder, lists its files, and previews or moves them.
 4. `main()` reads the command-line arguments and calls the organizer.
 
-## Screenshots for the assignment
+## Before and After Organization
 
-Add your own screenshots to a folder named `screenshots/`:
+### Before Organization
 
-- `before.png`: the sample folder before running the organizer.
-- `after.png`: the sample folder after running with `--apply`.
+The test folder contains unorganized files.
 
-The screenshots should show the actual test folder on your computer. Do not use
-mock screenshots.
+![Before Organization](screenshots/before.png)
+
+### After Organization
+
+The Python script automatically organizes files into Documents, Images and Spreadsheets folders.
+
+![After Organization](screenshots/after.png)
+
 
 ## Git history requirement
 
