@@ -126,3 +126,18 @@ Do not create fake or backdated commits. Push the completed repository to GitHub
 
 The tool organizes files directly inside the selected folder; it does not
 recursively reorganize files inside existing subfolders. It does not delete files.
+
+## Testing
+
+The project was manually tested using Python 3.12.10 in a virtual environment.
+
+| Test Case | Result |
+| --- | --- |
+| Python environment verification | Passed |
+| Missing folder handling | Passed |
+| Dry-run mode | Passed |
+| Actual file organization | Passed |
+| Duplicate filename handling | Passed |
+| Final folder structure verification | Passed |
+
+All sample files were successfully organized into their respective categories. Duplicate filenames were automatically renamed without overwriting existing files.
