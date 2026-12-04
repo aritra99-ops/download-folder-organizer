@@ -1,0 +1,5 @@
+Download Folder Organizer - Sample Document
+
+This file is used to test the Python file organizer.
+
+The script automatically moves text files into the Documents folder.
